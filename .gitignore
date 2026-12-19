@@ -1,0 +1,19 @@
+# arduino toolchain / caches (not project code)
+.tools/
+.workbuddy/
+
+# not part of this OLED repo (kept locally only)
+epd_test/
+测试结果.md
+
+# arduino build outputs
+build/
+*.bin
+*.elf
+*.map
+*.hex
+*.eep
+
+# OS / editor
+Thumbs.db
+.DS_Store
