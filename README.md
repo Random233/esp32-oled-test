@@ -7,6 +7,7 @@ ESP32 经典款开发板（30 针）驱动 4 针 OLED 模块的测试程序与�
 | 路径 | 说明 |
 |---|---|
 | `oled_test/oled_test.ino` | OLED 测试程序：I2C 扫描、自动尝试 0x3C/0x3D、屏幕显示 + 串口日志 |
+| `images/oled_test_result.jpg` | 实测照片（OLED 正常显示测试画面） |
 
 ## 接线
 
@@ -53,3 +54,9 @@ Wiring: VCC->3V3, GND->GND, SCL->GPIO22, SDA->GPIO21
 ```
 
 - I2C 地址 `0x3C`，SSD1306 初始化成功，屏幕正常显示，串口计数递增。
+
+## 测试照片
+
+![ESP32 驱动 SSD1306 OLED 实测照片：屏幕显示 OLED OK! / Addr: 0x3C / SDA=GPIO21 SCL=GPIO22 / Uptime](images/oled_test_result.jpg)
+
+上图为实测画面：OLED 运行 2355 秒后仍正常显示 `OLED OK!`、`Addr: 0x3C`、`SDA=GPIO21 SCL=GPIO22` 与计时行；ESP32-32D 板载 PWR/LED 点亮。
