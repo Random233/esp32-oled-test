@@ -2,6 +2,9 @@
 .tools/
 .workbuddy/
 
+# local WiFi credentials for oled_weather
+oled_weather/secrets.h
+
 # not part of this OLED repo (kept locally only)
 epd_test/
 测试结果.md
